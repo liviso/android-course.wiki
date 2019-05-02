@@ -1,4 +1,4 @@
 ### Entorno de Desarrollo
-* [Instalación en Windows](./instalacion_windows#Instalacion en Windows)
-* [Instalación en Mac](./instalacion_mac#Instalacion en Mac)
+* [Instalación en Windows](./instalacion_windows#Instalacion_en_Windows)
+* [Instalación en Mac](./instalacion_mac#Instalacion_en_Mac)
 ### Consumo de API's
