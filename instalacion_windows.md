@@ -4,4 +4,4 @@ Paso 1
 https://developer.android.com/studio
 
 ### Requisitos de Sistema
-![](https://snag.gy/el9WyQ.jpg)
+<img src="https://snag.gy/el9WyQ.jpg" width="48">
