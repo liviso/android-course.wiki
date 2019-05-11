@@ -1,5 +1,6 @@
 Dentro de cada módulo de app para Android, los archivos se muestran en los siguientes grupos:
 
+<img src="https://snag.gy/rH0IiJ.jpg" width="300" >
 
 ### Manifests
 Contiene el archivo AndroidManifest.xml.
