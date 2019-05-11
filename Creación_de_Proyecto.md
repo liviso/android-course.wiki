@@ -1,6 +1,10 @@
 Para crear un nuevo proyecto:
 File -> New -> New Project
 
+Application Name: Es el nombre que aparecerá en el menú del dispositivo donde se instale la aplicación.
+Company Domain: Es el identificador único de nuestra aplicación
 <img src="https://snag.gy/n4gcMN.jpg" width="500">
-
+<img src="https://snag.gy/ovcylU.jpg" width="500">
 <img src="https://snag.gy/jpfQ3V.jpg" width="500">
+
+
