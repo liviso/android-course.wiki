@@ -9,6 +9,8 @@ File -> New -> New Project
 Ejemplo del dominio de whatsApp:
 <img src="https://snag.gy/ovcylU.jpg" width="500">
 
+Plataformas para desarrollar en Android: https://developer.android.com/about?hl=es-419
+
 <img src="https://snag.gy/jpfQ3V.jpg" width="500">
 
 
