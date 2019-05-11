@@ -18,5 +18,6 @@ Contiene los archivos Java de código fuente separados por nombres de paquetes, 
 Contiene todos los recursos sin código, como diseños XML, strings de IU e imágenes de mapa de bits, divididos en subdirectorios pertinentes. 
 
 Documentación: 
+
 https://developer.android.com/studio/projects
 https://developer.android.com/guide/topics/manifest/manifest-intro?hl=es-419
