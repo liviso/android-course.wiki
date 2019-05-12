@@ -111,7 +111,8 @@ task clean(type: Delete) {
 ### Archivo de configuración de Gradle
 El archivo settings.gradle, ubicado en el directorio raíz del proyecto, indica a Gradle los módulos que debe incluir al compilar tu app.
 
-Documentación:
+### Documentación
+
 https://developer.android.com/studio/build
 
 Compilar tu App desde linea de comandos
