@@ -114,7 +114,8 @@ El archivo settings.gradle, ubicado en el directorio raíz del proyecto, indica 
 Documentación:
 https://developer.android.com/studio/build
 
-Compilar tu App desde linea de comandos:
+Compilar tu App desde linea de comandos
+
 https://developer.android.com/studio/build/building-cmdline.html
 
 Gradle
