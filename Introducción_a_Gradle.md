@@ -5,15 +5,50 @@ Android Studio usa Gradle, un paquete de herramientas de compilación avanzadas,
 El archivo build.gradle de nivel de módulo, ubicado en cada directorio project/module/, te permite configurar ajustes de compilación para el módulo específico en el que se encuentra. La configuración de esos ajustes de compilación te permite proporcionar opciones de empaquetado personalizadas.
 
 Ejemplo: 
-``` java
-public class BloquesEstaticos {
-    static {
-        System.out.println("Static block");
+``` gradle
+buildscript {
+
+  repositories {
+    mavenLocal()
+    maven {
+      url "https://repository.walmart.com/content/groups/public/"
     }
 
-     public static void main(String[] args) {
-         System.out.println("Hola Mundo");
+    maven {
+      url 'https://repository.walmart.com/content/repositories/jcenter/'
     }
+    
+    maven {
+      url 'https://repository.walmart.com/repository/dl_google/'
+    }
+  }
+  dependencies {
+    classpath 'com.android.tools.build:gradle:3.2.1'
+    classpath 'com.walmart.mobile.gradle:sem-version-bump:1.0.16'
+    // NOTE: Do not place your application dependencies here; they belong
+    // in the individual module build.gradle files
+  }
+}
+
+allprojects {
+  repositories {
+    mavenLocal()
+    maven {
+      url "https://repository.walmart.com/content/groups/public/"
+    }
+    maven {
+      url 'https://repository.walmart.com/content/repositories/jcenter/'
+    }
+    
+    maven {
+      url 'https://repository.walmart.com/repository/dl_google/'
+    }
+  }
+}
+
+
+task clean(type: Delete) {
+  delete rootProject.buildDir
 }
 ```
 
