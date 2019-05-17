@@ -9,8 +9,7 @@
 ### Prueba tu App
 * [Configura tu dispositivo físico](./Configura_tu_dispositivo_físico)
 ### Generación de APK
-### Firebase
-* [Quality]
+### Firebase (Quality)
 * [Crashlytics]
 * [Performance]
 * [Test Labs]
