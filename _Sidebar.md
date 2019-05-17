@@ -10,6 +10,6 @@
 * [Configura tu dispositivo físico](./Configura_tu_dispositivo_físico)
 ### Generación de APK
 ### Firebase (Quality)
-* [Crashlytics]
-* [Performance]
-* [Test Labs]
+* [Crashlytics](./Crashlytics)
+* [Performance](./Performance)
+* [Test Labs](./Test)
