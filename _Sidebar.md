@@ -8,7 +8,8 @@
 * [Ciclos de vida de una Actividad]
 ### Prueba tu App
 * [Configura tu dispositivo físico](./Configura_tu_dispositivo_físico)
-### Generación de APK (./Apk)
+### Generación de APK
+* [Genera el apk de tu app](./Apk)
 ### Firebase (Quality)
 * [Crashlytics](./Crashlytics)
 * [Performance](./Performance)
