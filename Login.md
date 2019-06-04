@@ -1,6 +1,9 @@
 1.- Cambiar el color primario del ActionBar
+
  `<color name="colorPrimary">#cc3c45</color>`
+
 2.- Agregar una el logo a nuestra aplicación.
+https://snag.gy/1LmDdW.jpg
 3.- Agregar un ImageView en main_activity.xml y agregar el logo correspondiente.
 4.- Alinear el ImageView al Constraint-Layout
 5.- Agregar un PlainText
