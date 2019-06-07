@@ -6,7 +6,7 @@
 * [Estructura de un proyecto Android](./Estructura_de_un_proyecto_Android)
 * [Introducción a Gradle](./Introducción_a_Gradle)
 * [Creación de Login](./Login)
-* [Ciclos de vida de una Actividad]
+* [Ciclos de vida de una Actividad](./Actividades_Ciclos_de_Vida)
 ### Prueba tu App
 * [Configura tu dispositivo físico](./Configura_tu_dispositivo_físico)
 ### Generación de APK
