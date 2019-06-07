@@ -19,7 +19,7 @@ https://material.io/tools/color/#!/?view.left=0&view.right=1&primary.color=d11b1
 ![](https://snag.gy/Xi2d8F.jpg)
 
 7.- Agregar Botón
-![](https://snag.gy/dwt3Oy.jpg)
+![](https://snag.gy/9RQAGu.jpg)
 
 9.- Agregar un Hint al Usuario y a la Contraseña.
 ![](https://snag.gy/dwt3Oy.jpg)
