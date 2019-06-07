@@ -27,5 +27,6 @@ https://material.io/tools/color/#!/?view.left=0&view.right=1&primary.color=d11b1
 10.- Agregar las lineas de guía y alinear los elementos a estas guías.
 <img src="https://snag.gy/AcvXeB.jpg" width="300">
 
+11.- Correr la aplicación en el emulador.
 <img src="https://snag.gy/ryHG9j.jpg" width="300">
 
