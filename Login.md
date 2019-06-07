@@ -23,6 +23,7 @@ https://material.io/tools/color/#!/?view.left=0&view.right=1&primary.color=d11b1
 
 9.- Agregar un Hint al Usuario y a la Contraseña.
 ![](https://snag.gy/9RQAGu.jpg)
+![](https://snag.gy/dwt3Oy.jpg)
 
 10.- Agregar las lineas de guía y alinear los elementos a estas guías.
 
