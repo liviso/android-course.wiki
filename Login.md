@@ -25,8 +25,7 @@ https://material.io/tools/color/#!/?view.left=0&view.right=1&primary.color=d11b1
 ![](https://snag.gy/ITMhd2.jpg)
 
 10.- Agregar las lineas de guía y alinear los elementos a estas guías.
-![](https://snag.gy/AcvXeB.jpg width="300")
-![](https://snag.gy/ryHG9j.jpg width="300")
+<img src="https://snag.gy/AcvXeB.jpg" width="500">
 
-
+<img src="https://snag.gy/ryHG9j.jpg" width="500">
 
